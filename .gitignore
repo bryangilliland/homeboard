@@ -1,0 +1,106 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# dependencies and build output at any depth
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# secrets and logs
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.dev.vars*
+*.log
+logs/
+
+# Cloudflare build and upload artifacts
+/cf/out/
+/cf/dist-worker/
+/cf/upload/
+/cf/manifest.json
+/cf/meta.json
+/cf/*.b64
+/cf/*.multipart
+.wrangler/
+
+# local screenshots and recordings
+/tv-fix-shots/
+/photo-fit/
+/media-flip/
+/cf/shots-*
+/cf/*.png
+/cf/vid/
+
+# machine-specific local testing and one-off deployment helpers
+/cf/album-ui.mjs
+/cf/buckets.mjs
+/cf/clip.mjs
+/cf/clip2.mjs
+/cf/flows.mjs
+/cf/interval.mjs
+/cf/lightboxcheck.mjs
+/cf/manifest.mjs
+/cf/measure.mjs
+/cf/measure2.mjs
+/cf/mediaflip.mjs
+/cf/next.config.orig.ts
+/cf/next.export.config.ts
+/cf/photofit.mjs
+/cf/proxyboth.mjs
+/cf/proxycheck.mjs
+/cf/proxycheck2.mjs
+/cf/scrollcheck.mjs
+/cf/six.mjs
+/cf/tick.mjs
+/cf/tilescroll.mjs
+/cf/verify-layout.mjs
+/cf/verify.sh
+
+# temporary Cloudflare build directory
+/.cf-build.*/
